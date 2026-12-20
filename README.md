@@ -1,6 +1,6 @@
 # The Missing Gingerbread Mystery
 
-A cozy Christmas detective game designed by my niece.
+A cozy Christmas detective game designed by my niece, Mia.
 
 Someone has been sneaking into Gingerbread Village and eating the houses with the red and green frosting. Help Detective Gnomes and his rabbit sidekick Carrots question all 8 suspects under the desk lamp, record their clues in the notebook, and eliminate the innocent treats until only the culprit is left.
 
