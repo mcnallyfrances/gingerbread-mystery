@@ -1,19 +1,32 @@
 # The Missing Gingerbread Mystery
 
-A cozy Christmas detective game designed by my niece, Mia.
+A Christmas detective game designed by my niece, Mia.
 
-Someone has been sneaking into Gingerbread Village and eating the houses with the red and green frosting. Help Detective Gnomes and his rabbit sidekick Carrots question all 8 suspects under the desk lamp, record their clues in the notebook, and eliminate the innocent treats until only the culprit is left.
+## North Pole Edition (main game)
 
-## How to play
+Gingerbread men have come alive and are smashing the town, and one of the elves who owns a store is behind it. You're a brand new elf in a snowy pixel-art North Pole. Explore, earn coins, and catch the culprit before the gingerbread men take over.
 
-1. Open `index.html` in any web browser (or visit the GitHub Pages link once it is turned on).
-2. Click **Open the Interrogation Room!**
-3. Type your own questions or tap the quick question buttons to interview each suspect.
-4. When you have the clues, click **Solve / Eliminate** and clear the 7 innocent suspects.
-5. Accuse the culprit and celebrate with Gingerbread Village!
+**Mia's rules**
+- You start with 50 coins. Tinsel's Shop sells the gear that opens each place: seeds, cocoa mix, an apron, ice skates, snow armor, a pet kit, and a science kit
+- Every store owner is a suspect, and the culprit changes every game
+- You get to ask one elf a question each day
+- Night comes every 5 minutes. The stores close and you go to bed
+- Every night the gingerbread men attack one place, but never the culprit's
+- At bedtime you get one guess. Show at least 2 clues as your proof
+- If every place except the culprit's gets shut down, the gingerbread men win
+- Snowball Towers: drag snowballs to your character and throw. Every 5 hits knocks a block off a castle. Winning pays 10 coins
+- Pet Adoption has a dog, cat, rabbit, turtle, and bird in different colors
+- Buy new characters for 20 coins (Snowman, Gnome, Gingerbread Man, Reindeer) and change outfits anytime
+- Take care of your hunger, boredom, and sleepiness
 
-Pick quiet Christmas music from the top bar anytime.
+There are surprises hidden around town too.
+
+**Controls:** arrow keys or WASD to walk, Shift to run, Space or E to use the button on screen. On a tablet, use the arrow pad or tap where you want to go. Progress saves on its own.
+
+## Classic
+
+Mia's original version is in [`classic/`](classic/index.html).
 
 ## Tech
 
-One self-contained HTML file: no installs, no build step, no internet connection needed. Music and sound effects are made with the Web Audio API, and the art is hand-coded SVG.
+Each game is one self-contained HTML file with no build step. The art is drawn in code as pixel art, and the sounds come from the Web Audio API.
