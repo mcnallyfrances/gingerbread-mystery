@@ -2,6 +2,8 @@
 
 A Christmas detective game designed by my niece, Mia.
 
+**Play it at [francesmcnally.com/gingerbread-mystery](https://francesmcnally.com/gingerbread-mystery).** The game files live in the portfolio repo under `games/gingerbread-mystery/`, and this repo's page sends visitors there.
+
 ## North Pole Edition (main game)
 
 Gingerbread men have come alive and are smashing the town, and one of the elves who owns a store is behind it. You're a brand new elf in a snowy pixel-art North Pole. Explore, earn coins, and catch the culprit before the gingerbread men take over.
@@ -25,7 +27,7 @@ There are surprises hidden around town too.
 
 ## Classic
 
-Mia's original version is in [`classic/`](classic/index.html).
+Mia's original version is at [francesmcnally.com/games/gingerbread-mystery/classic](https://francesmcnally.com/games/gingerbread-mystery/classic/).
 
 ## Tech
 
